@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+Use the existing TanStack Start file-based routes and keep shared cybersecurity game rules in `src/lib`; this keeps navigation maintainable and rule behavior testable.
